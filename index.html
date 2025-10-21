@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="java.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <title>CONSULTANDO CEP</title>
+</head>
+<body>
+    <h1>CONSULTANDO CEP</h1>
+    <form id="cepForm">
+        <label for="cepInput">Digite o CEP:</label>
+        <input type="text" id="cepInput" name="cepInput" required pattern="\d{5}-?\d{3}" placeholder="Ex: 12345-678">
+        <button type="submit">Consultar</button>
+    </form>
+    <div id="result"></div>
+    <div class="watermark">Feito por Paulo Eduardo</div>
+
+</body>
+</html>
